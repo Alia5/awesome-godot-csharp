@@ -44,3 +44,4 @@ A curated list of resources for the Godot Engine, that specifically target C# or
 Issue has been open for over two years, despite a path misconfiguration.  
 `mklink /D ".mono" ".godot/mono"` (run in cmd, not powershell)
 - [Godot and C# NativeAOT](https://github.com/godotengine/godot-docs/issues/9239)
+- [[ModuleInitializer] is not supported](https://github.com/godotengine/godot/issues/78513)
