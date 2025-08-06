@@ -34,7 +34,8 @@ A curated list of resources for the Godot Engine, that specifically target C# or
 
 ## Editor Support
 
-- [Godot C# VSCode Extension](https://github.com/godotengine/godot-csharp-vscode)
+- [Godot C# VSCode Extension](https://github.com/godotengine/godot-csharp-vscode) - Deprecated and generally not needed, **however**, it can still be useful to get autocompletions for attribute strings in AnimationPlayers etc.
+- [Debugging with Hot-Realding **and** remote Sceene Tree/Editor debugging Tools](./debug_w_hot_reload_AND_editor_remote_debug_tools)
 
 ## Known Issues
 
