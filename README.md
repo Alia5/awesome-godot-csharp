@@ -31,6 +31,7 @@ A curated list of resources for the Godot Engine, that specifically target C# or
 - [ConsoleCaptureC#](https://github.com/Alia5/Godot-ConsoleCapture-C-) - A C# library/Godot-Node enabling capture of all console output (stdout, stderr) to Godot Nodes.
 - [Mirage.Godot](https://github.com/James-Frowen/Mirage.Godot) - High level c# Networking for Godot based on popular open source Unity networking solutions Mirror and Mirage
 - [HCoroutines](https://github.com/Inspiaaa/HCoroutines) - HCoroutines is a library that helps you write game logic in an intuitive way by bringing the concept of hierarchical coroutines to Godot for the C# language.
+- [Godot Dialogue Manager](https://github.com/nathanhoad/godot_dialogue_manager) - A feature rich, plaintext, branching dialogue manager with explicit C# support.
 
 ## Editor Support
 
